@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "test": "vitest watch --reporter=dot",
+    "start": "live-server ./src"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^3.2.4",
+    "vitest": "^3.2.4",
+    "live-server": "^1.2.2"
+  }
+}
+
